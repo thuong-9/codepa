@@ -84,12 +84,14 @@ const galaxyParameters = {
   outsideColor: new THREE.Color(0x48b8b8),
 };
 
-const defaultHeartImages = Array.from({ length: 2 }, (_, i) => `images/img${i + 1}.jpg`);
+const defaultHeartImages = Array.from({ length: 3 }, (_, i) => `images/img${i + 1}.jpg`);
 
 const heartImages = [
   ...(window.dataCCD?.data?.heartImages || []),
   ...defaultHeartImages,
 ];
+
+console.log('Heart images used by vuntru scene:', heartImages);
 
 const textureLoader = new THREE.TextureLoader();
 const numGroups = heartImages.length;
@@ -819,7 +821,7 @@ let galaxyAudio = null;
 
 function preloadGalaxyAudio() {
   const audioSources = [
-    "AE THEM NHAC TUY NHA"
+    "/vutru/images/Người Gieo Mầm Xanh.mp3"
   ];
 
   const randomIndex = Math.floor(Math.random() * audioSources.length);

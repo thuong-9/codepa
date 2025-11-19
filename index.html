@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-vi">
 
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vietnamese Teachers' Day</title>
+    <title>Ngày nhà giáo Việt Nam</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.2.3/css/bootstrap-grid.min.css"
         integrity="sha512-JQksK36WdRekVrvdxNyV3B0Q1huqbTkIQNbz1dlcFVgNynEMRl0F8OSqOGdVppLUDIvsOejhr/W5L3G/b3J+8w=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -995,8 +995,8 @@
                 <div class="envelope"></div>
                 <div class="front"></div>
                 <div class="card">
-                    <div class="text">Vietnamese</br>
-                        Teachers'</br> Day!</div>
+                    <div class="text">Ngày</br>
+                        Nhà giáo</br> Việt Nam</div>
                     <div class="heart"></div>
                 </div>
                 <div class="hearts">
@@ -1091,7 +1091,7 @@
                     <div class="textLetter">
                         <div class="letterRow">
 
-                            <img src="./image/thay.webp" class="letterImg">
+                            <img src="./image/thay.jpg" class="letterImg">
 
                             <div class="letterText">
                                 <h2></h2>
@@ -1235,7 +1235,7 @@
         // .textLetter text h2
         let indexText = 0;
         let textLetter = document.querySelector('.textLetter h2');
-        const textLetterH2 = "Kính gửi thầy cô!";
+        const textLetterH2 = "Thân gửi cô Ngọc!";
         let timoutTextLetter;
 
         function textCharLetter() {
@@ -1263,7 +1263,7 @@
         // chữ của thư bạn muốn gửi
         let indexTextContent = 0;
         let textLetterContent = document.querySelector('.contentLetter');
-        const textLetterP = "Hôm nay là ngày 20/11/2025. Nhân ngày tôn vinh những “người lái đò”, em xin gửi tới thầy/cô lời tri ân sâu sắc. Cảm ơn thầy/cô đã dành cả trái tim và tuổi trẻ để dẫn dắt chúng em trưởng thành từng ngày. Chúc thầy/cô luôn mạnh khỏe, tràn đầy nhiệt huyết và mãi mãi được đong đầy yêu thương từ bao thế hệ học trò.";
+        const textLetterP = "Nhân ngày 20/11, ngày tri ân những người làm nghề gieo chữ, con xin gửi đến mẹ – vừa là cô giáo, vừa là người mẹ tuyệt vời nhất – lời biết ơn sâu sắc. Cảm ơn mẹ đã dành bao tâm huyết, tình yêu nghề và cả trái tim mình để dạy dỗ học trò và nuôi dưỡng con nên người. Chúc mẹ luôn mạnh khỏe, hạnh phúc và mãi giữ được ngọn lửa yêu nghề sáng mãi trong tim. Con tự hào về mẹ vô cùng.";
         let timoutTextLetterContent;
         function textCharLetterContent() {
             if (indexTextContent < textLetterP.length) {
@@ -1277,7 +1277,7 @@
             }
         }
         function funcTimeoutLetterContent() {
-            indexTextContent = 0; // Reset indexTextContent
+            indexTextContent = 0; 
             textLetterContent.textContent = ''; // Xóa nội dung hiện tại của textLetter
             clearInterval(timoutTextLetterContent);
             timoutTextLetterContent = setInterval(() => {

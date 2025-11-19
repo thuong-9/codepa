@@ -1,4 +1,4 @@
-<<<<<<< HEAD html,
+html,
 body {
   width: 100vw;
   height: 100vh;
@@ -248,9 +248,8 @@ body:not(.landscape-warning-active) #container canvas {
   100% {
     transform: rotate(-18deg);
   }
-
-  =======html,
-  body {
+}
+html,body {
     width: 100vw;
     height: 100vh;
     overflow: hidden;
@@ -499,6 +498,4 @@ body.portrait #landscape-warning {
     100% {
       transform: rotate(-18deg);
     }
-
-    >>>>>>>9502ce0db30f9420a500a663222084659d2848f2
   }
