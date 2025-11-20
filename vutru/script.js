@@ -821,7 +821,7 @@ let galaxyAudio = null;
 
 function preloadGalaxyAudio() {
   const audioSources = [
-    "/vutru/images/Người Gieo Mầm Xanh.mp3"
+    "./images/Người Gieo Mầm Xanh.mp3"
   ];
 
   const randomIndex = Math.floor(Math.random() * audioSources.length);
